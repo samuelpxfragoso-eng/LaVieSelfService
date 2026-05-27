@@ -1,0 +1,8 @@
+{
+  "name": "Lavanderia La Vie - Self Service 60 Minutos",
+  "description": "Lavanderia Self Service Premium em São Paulo (Lapa / Água Branca). Lave e seque suas roupas em apenas 60 minutos com Omo e Comfort inclusos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
