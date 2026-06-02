@@ -36,11 +36,11 @@ import {
 
 const FAQSection = () => {
   const faqs = [
-    { q: "Qual o tempo total de lavagem e secagem?", a: "O ciclo de lavagem leva em torno de 30 minutos e o ciclo de secagem dura mais 30 minutos. Suas roupas saem limpas, perfumadas, lavadas e secas em apenas 60 minutos!" },
-    { q: "Qual o valor de cada ciclo?", a: "O valor é de R$ 17,90 para o ciclo de lavagem de até 10kg de roupas, e R$ 17,90 para o ciclo de secagem de até 10kg. Oferecemos o melhor custo-benefício de São Paulo." },
-    { q: "Como funciona o serviço do autoatendimento (Self-Service)?", a: "É muito prático. Você coloca suas roupas em nossas lavadoras ou secadoras industriais, faz o pagamento no totem interativo rápido e as máquinas fazem o resto!" },
-    { q: "Preciso trazer meu próprio sabão e amaciante?", a: "Não se preocupe! Sabão Omo e Amaciante Comfort da linha profissional já são dosados de forma totalmente automatizada em cada ciclo de lavagem pelas próprias máquinas, sem nenhum valor adicional!" },
-    { q: "Posso lavar edredom, cobertor e peças pesadas?", a: "Sim! Nossos equipamentos industriais de alta tecnologia têm excelente capacidade e suportam perfeitamente cobertores pesados, edredons de casal, toalhas grossas e roupas volumosas de cama e banho." },
+    { q: "Qual o tempo total de lavagem e secagem?", a: "O ciclo de lavagem leva em torno de 35 minutos e o ciclo de secagem dura mais 40 minutos. Suas roupas saem limpas, perfumadas, lavadas e secas em apenas 75 minutos!" },
+    { q: "Qual o valor de cada ciclo?", a: "O valor é de R$ 18,50 para o ciclo de lavagem de até 10kg de roupas, e R$ 18,50 para o ciclo de secagem de até 10kg. Oferecemos o melhor custo-benefício de São Paulo." },
+    { q: "Como funciona o serviço do autoatendimento (Self-Service)?", a: "É muito prático. Você coloca suas roupas em nossas lavadoras ou secadoras de alta tecnologia, faz o pagamento no totem interativo rápido e as máquinas fazem o resto!" },
+    { q: "Preciso trazer meu próprio sabão e amaciante?", a: "Não se preocupe! Sabão profissional e amaciante da linha profissional já são dosados de forma totalmente automatizada em cada ciclo de lavagem pelas próprias máquinas, sem nenhum valor adicional!" },
+    { q: "Posso lavar edredom, cobertor e peças pesadas?", a: "Sim! Nossos equipamentos de alta tecnologia têm excelente capacidade e suportam perfeitamente cobertores pesados, edredons de casal, toalhas grossas e roupas volumosas de cama e banho." },
     { q: "Quais as formas de pagamento aceitas?", a: "Aceitamos Pix, cartões de débito e crédito diretamente no nosso totem automatizado para sua total conveniência." },
     { q: "Há assistência no local caso eu tenha dúvidas?", a: "Sim! Se for sua primeira vez ou se precisar de qualquer ajuda para utilizar o totem ou escolher as máquinas, nosso especialista de plantão estará disponível no local para guiar você." },
     { q: "Onde a lavanderia está localizada?", a: "Estamos em um novo e amplo espaço na Rua Clélia, 414 — Água Branca, São Paulo, bem pertinho do Allianz Parque. Contamos com fácil acesso e estacionamento local." }
@@ -192,21 +192,21 @@ const Navbar = () => {
 
       <nav className="bg-white/90 backdrop-blur-xl border-b border-lavie-gold/10">
         <div className="max-w-7xl mx-auto px-6 lg:px-12">
-          <div className="flex justify-between h-20 items-center">
+          <div className="flex justify-between h-24 items-center">
             <div className="flex items-center gap-4">
               <div className="relative group">
                 <div className="absolute inset-0 bg-lavie-gold/20 blur-xl rounded-full opacity-0 group-hover:opacity-100 transition-all duration-700"></div>
-                <div className="relative logo-shine-container rounded-full overflow-hidden border-2 border-lavie-gold/30 w-16 h-16 flex items-center justify-center bg-white shadow-lg">
+                <div className="relative logo-shine-container rounded-full overflow-hidden border-2 border-lavie-gold/30 w-20 h-20 flex items-center justify-center bg-white shadow-lg">
                   <img 
-                    src="https://res.cloudinary.com/dd5y5e0q7/image/upload/v1779922044/WhatsApp_Image_2026-05-03_at_3.11.51_PM_1_ulj60w.jpg" 
+                    src="https://res.cloudinary.com/dd5y5e0q7/image/upload/v1780422176/WhatsApp_Image_2026-06-02_at_2.39.57_PM_kcpyng.jpg" 
                     alt="Lavanderia La Vie Logo" 
-                    className="h-full w-full object-cover brightness-110"
+                    className="h-full w-full object-cover brightness-110 animate-float"
                   />
                 </div>
               </div>
-              <div className="flex flex-col -space-y-1 hidden sm:flex">
-                <span className="font-serif text-2xl font-bold text-lavie-navy tracking-tight" translate="no">
-                  LA <span className="text-lavie-gold">VIE</span>
+              <div className="flex flex-col -space-y-1.5 hidden sm:flex">
+                <span className="font-cinzel text-3xl font-bold text-lavie-navy tracking-tight" translate="no">
+                  LA VIE
                 </span>
                 <span className="font-sans text-[8px] font-black uppercase tracking-[0.4em] text-lavie-pool">
                   LAVANDERIA
@@ -216,7 +216,6 @@ const Navbar = () => {
             
             <div className="hidden md:flex items-center gap-10 text-[10px] font-bold uppercase tracking-[0.2em] text-lavie-navy/70">
               <a href="#precos" className="hover:text-lavie-gold transition-colors">Preços</a>
-              <a href="#servicos" className="hover:text-lavie-gold transition-colors">Serviços</a>
               <a href="#faq" className="hover:text-lavie-gold transition-colors">Dúvidas</a>
               <a href="#localizacao" className="hover:text-lavie-gold transition-colors">Localização</a>
               <a 
@@ -245,7 +244,6 @@ const Navbar = () => {
             >
               <div className="px-6 py-8 space-y-6">
                 <a href="#precos" className="block text-sm font-bold uppercase tracking-widest text-lavie-offwhite" onClick={() => setIsOpen(false)}>Preços</a>
-                <a href="#servicos" className="block text-sm font-bold uppercase tracking-widest text-lavie-offwhite" onClick={() => setIsOpen(false)}>Serviços</a>
                 <a href="#faq" className="block text-sm font-bold uppercase tracking-widest text-lavie-offwhite" onClick={() => setIsOpen(false)}>Dúvidas</a>
                 <a href="#localizacao" className="block text-sm font-bold uppercase tracking-widest text-lavie-offwhite" onClick={() => setIsOpen(false)}>Localização</a>
                 <a 
@@ -402,10 +400,10 @@ const SixtyMinSection = () => {
             <h2 className="font-serif text-5xl lg:text-7xl font-bold text-lavie-navy mb-8 leading-none">
               Sua roupa <br/>
               pronta em <br/>
-              <span className="text-lavie-gold italic">60 Minutos.</span>
+              <span className="text-lavie-gold italic">75 Minutos.</span>
             </h2>
             <p className="text-lavie-navy/60 text-lg leading-relaxed mb-10 font-medium max-w-md">
-              Lave e seque suas roupas em tempo recorde. Tecnologia industrial rápida e precisa para que você não perca nem um minuto do seu dia. Roupas limpinhas e cheirosas em aproximadamente uma hora.
+              Lave e seque suas roupas em tempo recorde. Tecnologia de alta performance rápida e precisa para que você não perca nem um minuto do seu dia. Roupas limpinhas e cheirosas em aproximadamente 75 minutos.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <a 
@@ -443,7 +441,7 @@ const SixtyMinSection = () => {
             </div>
             
             <div className="absolute -top-6 -right-6 bg-lavie-gold text-lavie-navy px-8 py-6 rounded-2xl shadow-2xl border border-white/20 ring-1 ring-lavie-gold animate-float">
-              <p className="text-3xl font-serif font-bold leading-tight">60'</p>
+              <p className="text-3xl font-serif font-bold leading-tight">75'</p>
               <p className="text-[8px] font-black uppercase tracking-widest leading-none">Minutos</p>
             </div>
           </motion.div>
@@ -532,9 +530,9 @@ const InstagramFeed = () => {
 const ProcessAndItems = () => {
   const items = [
     { name: "Camisas & Camisetas", icon: <Shirt className="w-5 h-5" /> },
-    { name: "Calças, Calções & Shorts", icon: <Zap className="w-5 h-5" /> },
+    { name: "Calças & Shorts", icon: <Zap className="w-5 h-5" /> },
     { name: "Vestidos, Saias & Blusas", icon: <Sparkles className="w-5 h-5" /> },
-    { name: "Moletons, Jaquetas & Casacos", icon: <Award className="w-5 h-5" /> },
+    { name: "Moletons", icon: <Award className="w-5 h-5" /> },
     { name: "Roupas de Academia / Dry-Fit", icon: <Zap className="w-5 h-5" /> },
     { name: "Roupas Íntimas, Meias & Pijamas", icon: <ShieldCheck className="w-5 h-5" /> },
   ];
@@ -554,7 +552,7 @@ const ProcessAndItems = () => {
                 { title: "Separe & Abasteça", desc: "Traga suas peças de vestuário, cama ou banho e abasteça uma máquina disponível de até 10kg." },
                 { title: "Selecione e Pague", desc: "No totem inteligente próprio, selecione o número da sua máquina e efetue o pagamento simplificado via Pix ou cartão." },
                 { title: "Dosagem Automática", desc: "A máquina faz a higienização com liberação automática e inteligente de sabão e amaciante profissionais premium." },
-                { title: "Secagem Rápida", desc: "Transfira suas roupas para a secadora industrial e em breve estarão quentes, fofinhas e prontas para dobrar e guardar." },
+                { title: "Secagem Rápida", desc: "Transfira suas roupas para a secadora premium e em breve estarão quentes, fofinhas e prontas para dobrar e guardar." },
               ].map((step, i) => (
                 <div key={i} className="gold-block-ring p-8 !rounded-[2.5rem] flex gap-6 group hover:translate-x-2 transition-transform">
                   <div className="w-10 h-10 rounded-full bg-lavie-navy text-lavie-gold flex items-center justify-center font-black flex-shrink-0 border border-lavie-gold/30 shadow-lg">
@@ -607,7 +605,7 @@ const ProcessAndItems = () => {
                     className="relative w-48 h-48 md:w-56 md:h-56 rounded-full overflow-hidden border-4 border-lavie-gold ring-8 ring-lavie-gold/15 logo-shine-container shadow-2xl bg-lavie-navy group"
                   >
                     <img
-                      src="https://res.cloudinary.com/dd5y5e0q7/image/upload/v1779922044/WhatsApp_Image_2026-05-03_at_3.11.51_PM_1_ulj60w.jpg"
+                      src="https://res.cloudinary.com/dd5y5e0q7/image/upload/v1780422176/WhatsApp_Image_2026-06-02_at_2.39.57_PM_kcpyng.jpg"
                       alt="Lavanderia Self-Service"
                       className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105 brightness-110"
                     />
@@ -620,7 +618,7 @@ const ProcessAndItems = () => {
               <div className="mt-12 p-8 border-t border-lavie-gold/20 flex flex-col sm:flex-row justify-between items-center gap-6">
                 <div>
                   <p className="text-xs font-bold uppercase tracking-widest text-lavie-navy/50">Tempo de Processamento</p>
-                  <p className="font-serif text-2xl font-bold text-lavie-navy">Apenas 60 Minutos</p>
+                  <p className="font-serif text-2xl font-bold text-lavie-navy">Apenas 75 Minutos</p>
                 </div>
                 <a 
                   href="#precos"
@@ -673,7 +671,7 @@ const AirbnbSection = () => {
               <span className="text-lavie-gold italic">Anfitriões.</span>
             </h2>
             <p className="text-lavie-navy/70 text-lg leading-relaxed mb-10 font-medium">
-              A resposta mais ágil para enxovais de Airbnb na Lapa e Água Branca. Lave e seque lençóis e toalhas de forma expressa em apenas 60 minutos de maneira autônoma, garantindo a nota máxima dos hóspedes.
+              A resposta mais ágil para enxovais de Airbnb na Lapa e Água Branca. Lave e seque lençóis e toalhas de forma expressa em apenas 75 minutos de maneira autônoma, garantindo a nota máxima dos hóspedes.
             </p>
             
             <div className="flex flex-col gap-6">
@@ -733,7 +731,7 @@ const Hero = () => {
             <h1 className="font-serif text-6xl lg:text-8xl font-bold leading-[1] mb-8 text-lavie-navy">
               Lave e Seque <br/>
               Roupas em <br/>
-              <span className="text-lavie-gold italic">60 Minutos.</span>
+              <span className="text-lavie-gold italic">75 Minutos.</span>
             </h1>
 
             <p className="text-lavie-navy/60 max-w-md text-lg leading-relaxed mb-10 font-medium">
@@ -749,7 +747,7 @@ const Hero = () => {
               </a>
               <div className="flex items-center gap-4 border-l border-lavie-gold/20 pl-6">
                 <div>
-                  <p className="font-serif text-2xl font-bold text-lavie-navy leading-none">R$ 17,90</p>
+                  <p className="font-serif text-2xl font-bold text-lavie-navy leading-none">R$ 18,50</p>
                   <p className="text-[8px] font-black uppercase tracking-[0.2em] text-lavie-pool mt-1">Ciclo Promocional</p>
                 </div>
               </div>
@@ -800,106 +798,10 @@ const Hero = () => {
                   {[...Array(5)].map((_, i) => <Star key={i} className="w-3 h-3 fill-current" />)}
                 </div>
                 <p className="text-[9px] font-black uppercase tracking-widest text-lavie-pool">Autoatendimento Express</p>
-                <p className="text-xs font-medium text-lavie-navy/80">Roupas prontas em 60 min. Sabão & amaciante inclusos.</p>
+                <p className="text-xs font-medium text-lavie-navy/80">Roupas prontas em 75 min. Sabão & amaciante inclusos.</p>
               </motion.div>
             </div>
           </motion.div>
-        </div>
-      </div>
-    </section>
-  );
-};
-
-const Services = () => {
-  const categories = [
-    {
-      title: "Lavagem Inteligente",
-      desc: "Dosagem automática de sabão Omo e amaciante Comfort profissionais inclusos em todas as lavagens.",
-      icon: <Droplets className="w-6 h-6" />,
-      color: "lavie-pool"
-    },
-    {
-      title: "Secagem Express",
-      desc: "Fluxo inteligente de ar quente que regula a temperatura, eliminando rugas e deixando as roupas super fofas.",
-      icon: <Zap className="w-6 h-6" />,
-      color: "lavie-gold"
-    },
-    {
-      title: "Enxovais de Airbnb",
-      desc: "Trocas ultra-rápidas de lençóis e toalhas com frescor impecável a tempo para a próxima estadia.",
-      icon: <Shirt className="w-6 h-6" />,
-      color: "lavie-gold"
-    },
-    {
-      title: "Cobertores & Edredons",
-      desc: "Capacidade industrial excelente para edredons King, mantas e capas pesadas que não cabem em casa.",
-      icon: <Waves className="w-6 h-6" />,
-      color: "lavie-pool"
-    },
-    {
-      title: "Totem Integrado",
-      desc: "Painel interativo e inteligente para acionamento de ciclos com pagamento rápido via Pix ou cartão.",
-      icon: <CheckCircle2 className="w-6 h-6" />,
-      color: "lavie-gold"
-    },
-    {
-      title: "Ambiente Boutique",
-      desc: "Espaço agradável, perfumado, climatizado, com Wi-Fi grátis e tomadas para o seu máximo conforto.",
-      icon: <Sparkles className="w-6 h-6" />,
-      color: "lavie-pool"
-    }
-  ];
-
-  return (
-    <section id="servicos" className="py-32 bg-white border-y border-lavie-gold/10">
-      <div className="max-w-7xl mx-auto px-6 lg:px-12">
-        <div className="lg:grid lg:grid-cols-12 gap-16 items-start">
-          
-          {/* Column 1: Intro & Branding Video */}
-          <div className="lg:col-span-4 mb-16 lg:mb-0">
-            <h2 className="text-[10px] font-black text-lavie-pool uppercase tracking-[0.4em] mb-6">Expertise <span translate="no">La Vie</span></h2>
-            <h3 className="font-serif text-5xl lg:text-6xl font-bold text-lavie-navy leading-tight mb-8">Serviços que vão <br/> além do comum.</h3>
-            
-            <p className="text-lavie-navy/50 text-base mb-10 leading-relaxed italic border-l-2 border-lavie-gold pl-4 max-w-sm">
-              "Combine a rapidez do autoatendimento com a perfeição da lavagem assistida."
-            </p>
-
-            <div className="gold-block-ring overflow-hidden aspect-video lg:aspect-[4/5] xl:aspect-[3/4] relative bg-lavie-navy shadow-xl">
-              <video 
-                autoPlay 
-                muted 
-                loop 
-                playsInline
-                className="w-full h-full object-cover"
-                id="services_video"
-              >
-                <source src="https://res.cloudinary.com/dd5y5e0q7/video/upload/v1779922437/WhatsApp_Video_2026-05-20_at_4.18.50_PM_x0lh9i.mp4" type="video/mp4" />
-              </video>
-              <div className="absolute inset-0 bg-gradient-to-t from-lavie-navy/40 to-transparent pointer-events-none"></div>
-            </div>
-          </div>
-
-          {/* Column 2: Categories lists */}
-          <div className="lg:col-span-8">
-            <div className="grid sm:grid-cols-2 gap-8">
-              {categories.map((cat, i) => (
-                <motion.div 
-                  key={i}
-                  whileHover={{ y: -10 }}
-                  className="gold-block-ring p-8 group !rounded-[2.5rem]"
-                >
-                  <div className={`w-12 h-12 flex items-center justify-center mb-6 border border-lavie-gold/20 text-lavie-gold group-hover:bg-lavie-gold group-hover:text-white transition-all rounded-full overflow-hidden shadow-inner`}>
-                    {cat.icon}
-                  </div>
-                  <h4 className="font-serif text-xl font-bold text-lavie-navy mb-3 group-hover:text-lavie-gold transition-colors">{cat.title}</h4>
-                  <p className="text-lavie-navy/60 text-xs leading-relaxed">
-                    {cat.desc}
-                  </p>
-                </motion.div>
-              ))}
-            </div>
-          </div>
-
         </div>
       </div>
     </section>
@@ -1005,14 +907,14 @@ const Footer = () => {
             <div className="flex items-center gap-4 mb-10">
               <div className="logo-shine-container rounded-full overflow-hidden border-2 border-lavie-gold/30 w-24 h-24 flex items-center justify-center bg-white shadow-2xl ring-8 ring-lavie-gold/10">
                 <img 
-                  src="https://res.cloudinary.com/dd5y5e0q7/image/upload/v1779922044/WhatsApp_Image_2026-05-03_at_3.11.51_PM_1_ulj60w.jpg" 
+                  src="https://res.cloudinary.com/dd5y5e0q7/image/upload/v1780422176/WhatsApp_Image_2026-06-02_at_2.39.57_PM_kcpyng.jpg" 
                   alt="Lavanderia La Vie Logo Footer" 
                   className="h-full w-full object-cover brightness-110"
                 />
               </div>
             </div>
             <p className="text-lavie-navy/50 max-w-sm mb-12 text-sm leading-relaxed italic">
-              "Sua lavanderia self-service premium de 60 minutos na Lapa e Água Branca - SP. Lave e seque suas roupas com rapidez, praticidade e a máxima economia."
+              "Sua lavanderia self-service premium de 75 minutos na Lapa e Água Branca - SP. Lave e seque suas roupas com rapidez, praticidade e a máxima economia."
             </p>
             <div className="flex gap-6">
               {[Instagram, Facebook, MessageCircle].map((Icon, i) => (
@@ -1026,9 +928,9 @@ const Footer = () => {
           <div>
             <h5 className="font-bold text-[10px] uppercase tracking-[0.2em] text-lavie-gold mb-10">Menu</h5>
             <div className="space-y-6">
-              {['Serviços', 'O Conceito', 'Diferenciais', 'Localização'].map((item) => (
-                <a key={item} href="#" className="block text-xs font-bold uppercase tracking-widest text-lavie-navy/60 hover:text-lavie-gold transition-colors">{item}</a>
-              ))}
+              <a href="#precos" className="block text-xs font-bold uppercase tracking-widest text-lavie-navy/60 hover:text-lavie-gold transition-colors">Preços</a>
+              <a href="#faq" className="block text-xs font-bold uppercase tracking-widest text-lavie-navy/60 hover:text-lavie-gold transition-colors">Dúvidas</a>
+              <a href="#localizacao" className="block text-xs font-bold uppercase tracking-widest text-lavie-navy/60 hover:text-lavie-gold transition-colors">Localização</a>
             </div>
           </div>
 
@@ -1072,7 +974,7 @@ const PricingSection = () => {
             Nossos <span className="text-lavie-gold italic">Preços.</span>
           </h2>
           <p className="text-white/60 font-medium max-w-xl mx-auto text-base">
-            Lave e seque de forma totalmente autônoma ou assistida. Nossas máquinas de alta tecnologia contam com sabão Omo e amaciante Comfort profissionais inclusos.
+            Lave e seque de forma totalmente autônoma ou assistida. Nossas máquinas de alta tecnologia contam com sabão profissional e amaciante de linha profissional inclusos.
           </p>
         </div>
 
@@ -1096,11 +998,11 @@ const PricingSection = () => {
               <ul className="space-y-4 mb-8">
                 {[
                   "Até 10kg de roupas (cesto cheio)",
-                  "Sabão Profissional OMO incluso",
-                  "Amaciante Comfort Concentrado incluso",
-                  "Ciclo completo em 30 minutos",
+                  "Sabão Profissional incluso",
+                  "Amaciante Concentrado incluso",
+                  "Ciclo completo de alta tecnologia",
                   "Sem custo extra por produtos",
-                  "Equipamentos industriais modernos"
+                  "Equipamentos modernos"
                 ].map((item, index) => (
                   <li key={index} className="flex items-center gap-3 text-xs font-semibold text-white/80">
                     <CheckCircle2 className="w-4 h-4 text-lavie-pool flex-shrink-0" />
@@ -1113,7 +1015,7 @@ const PricingSection = () => {
             <div className="border-t border-white/10 pt-8 mt-4">
               <div className="flex items-baseline gap-2 mb-6">
                 <span className="text-sm font-semibold text-white/40 uppercase tracking-widest">R$</span>
-                <span className="text-5xl font-serif font-black text-white group-hover:text-lavie-gold transition-colors">17,90</span>
+                <span className="text-5xl font-serif font-black text-white group-hover:text-lavie-gold transition-colors">18,50</span>
                 <span className="text-xs text-white/50">/ ciclo</span>
               </div>
               <a 
@@ -1138,7 +1040,7 @@ const PricingSection = () => {
               </div>
               <h3 className="font-serif text-3xl font-bold text-white mb-3">Ciclo de Secagem</h3>
               <p className="text-white/50 text-xs font-semibold mb-8 leading-relaxed">
-                Secagem industrial ultra-rápida com fluxo inteligente de ar de alta vazão para maciez extraordinária.
+                Secagem ultra-rápida com fluxo inteligente de ar de alta vazão para maciez extraordinária.
               </p>
               
               <ul className="space-y-4 mb-8">
@@ -1146,7 +1048,7 @@ const PricingSection = () => {
                   "Até 10kg de roupas (cesto cheio)",
                   "Controle térmico inteligente de fibra",
                   "Ação anti-ácaro de alta temperatura",
-                  "Ciclo express em 30 minutos",
+                  "Ciclo de alta eficiência",
                   "Roupas prontas para dobrar e guardar",
                   "Dispensa passadoria para peças comuns"
                 ].map((item, index) => (
@@ -1161,7 +1063,7 @@ const PricingSection = () => {
             <div className="border-t border-white/10 pt-8 mt-4">
               <div className="flex items-baseline gap-2 mb-6">
                 <span className="text-sm font-semibold text-white/40 uppercase tracking-widest">R$</span>
-                <span className="text-5xl font-serif font-black text-white group-hover:text-lavie-gold transition-colors">17,90</span>
+                <span className="text-5xl font-serif font-black text-white group-hover:text-lavie-gold transition-colors">18,50</span>
                 <span className="text-xs text-white/50">/ ciclo</span>
               </div>
               <a 
@@ -1190,18 +1092,17 @@ const PricingSection = () => {
               </div>
               <h3 className="font-serif text-3xl font-bold text-lavie-navy mb-3 font-bold">Combo Express</h3>
               <p className="text-lavie-navy/60 text-xs font-semibold mb-8 leading-relaxed">
-                A experiência em 60 min definitiva: lave e seque com rapidez, frescor e economia imbatíveis.
+                A experiência em 75 min definitiva: lave e seque com rapidez, frescor e economia imbatíveis.
               </p>
               
               <ul className="space-y-4 mb-8">
                 {[
-                  "1 Ciclo de Lavagem Completa (30 min)",
-                  "1 Ciclo de Secagem Completa (30 min)",
-                  "Sabão Omo & Amaciante Comfort inclusos",
+                  "1 Ciclo de Lavagem Completa",
+                  "1 Ciclo de Secagem Completa",
+                  "Sabão profissional & amaciante inclusos",
                   "Insumos profissionais de graça",
                   "Atendimento assistido se precisar",
-                  "Wi-Fi e ambiente climatizado grátis",
-                  "Enxovais Airbnb limpinhos na hora"
+                  "Wi-Fi e ambiente climatizado grátis"
                 ].map((item, index) => (
                   <li key={index} className="flex items-center gap-3 text-xs font-bold text-lavie-navy/80">
                     <CheckCircle2 className="w-4 h-4 text-lavie-gold flex-shrink-0" />
@@ -1214,7 +1115,7 @@ const PricingSection = () => {
             <div className="border-t border-lavie-navy/10 pt-8 mt-4">
               <div className="flex items-baseline gap-2 mb-6">
                 <span className="text-sm font-black text-lavie-navy/40 uppercase tracking-widest">R$</span>
-                <span className="text-5xl font-serif font-black text-lavie-navy">35,80</span>
+                <span className="text-5xl font-serif font-black text-lavie-navy">37,00</span>
                 <span className="text-xs text-lavie-navy/50 font-semibold">/ total</span>
               </div>
               <a 
@@ -1251,7 +1152,6 @@ export default function App() {
       <AirbnbSection />
       <InstagramFeed />
       <ProcessAndItems />
-      <Services />
       <LocationContact />
       <FAQSection />
       <FinalCTASection />
